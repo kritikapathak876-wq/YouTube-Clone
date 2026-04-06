@@ -1,0 +1,32 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+
+.navbar { display: flex; justify-content: space-between; padding: 10px 2%; background: #fff; align-items: center; position: sticky; top: 0; z-index: 10; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.logo { width: 100px; }
+.search-box { display: flex; border: 1px solid #ccc; border-radius: 20px; padding: 5px 15px; width: 400px; }
+.search-box input { width: 100%; border: none; outline: none; }
+.user-profile { background: #ff5722; color: #fff; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+
+.content { padding: 20px; background: #f9f9f9; min-height: 100vh; }
+.list-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+
+.vid-list { cursor: pointer; transition: 0.3s; }
+.vid-list:hover { transform: scale(1.02); }
+.vid-list img { width: 100%; border-radius: 12px; }
+.vid-info { margin-top: 10px; }
+.vid-info h3 { font-size: 14px; margin-bottom: 5px; }
+.vid-info p { font-size: 12px; color: #606060; }
+
+/* VIDEO OVERLAY - THIS MAKES IT WORK */
+.video-overlay {
+    display: none; /* Hidden until a thumbnail is clicked */
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.95);
+    z-index: 999;
+    justify-content: center;
+    align-items: center;
+}
+
+.video-box { width: 90%; max-width: 800px; position: relative; }
+.close-btn { color: white; cursor: pointer; font-size: 20px; display: block; margin-bottom: 10px; text-align: right; }

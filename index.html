@@ -1,0 +1,47 @@
+
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VideoTube | BCA Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <i class="fas fa-bars"></i>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" class="logo">
+        </div>
+        <div class="nav-middle">
+            <div class="search-box">
+                <input type="text" placeholder="Search">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+        <div class="nav-right">
+            <i class="fas fa-video"></i>
+            <div class="user-profile">A</div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <main class="content">
+            <div class="list-container" id="video-grid">
+                </div>
+        </main>
+    </div>
+
+    <div id="videoPlayerOverlay" class="video-overlay">
+        <div class="video-box">
+            <span class="close-btn" onclick="closeVideo()">&times; Close Player</span>
+            <div id="playerContainer"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
